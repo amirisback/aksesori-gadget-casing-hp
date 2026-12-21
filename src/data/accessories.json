@@ -15,7 +15,7 @@
       "name": "Casing HP",
       "shortName": "Casing",
       "description": "MagSafe, matte anti-sidik jari & armor anti-drop",
-      "image": "/images/case-matte-black.svg"
+      "image": "/images/case-matte-black.webp"
     },
     {
       "id": "charger-gan",
@@ -23,7 +23,7 @@
       "name": "Charger GaN",
       "shortName": "Charger GaN",
       "description": "Fast charging PD 30W–65W ringkas & dingin",
-      "image": "/images/charger-gan-65w.svg"
+      "image": "/images/charger-gan-65w.webp"
     },
     {
       "id": "kabel-data",
@@ -31,7 +31,7 @@
       "name": "Kabel Data",
       "shortName": "Kabel",
       "description": "Braided nylon 100W USB-C & Lightning MFi",
-      "image": "/images/cable-braided-usbc.svg"
+      "image": "/images/cable-braided-usbc.webp"
     },
     {
       "id": "tempered-glass",
@@ -39,7 +39,7 @@
       "name": "Tempered Glass",
       "shortName": "Glass 9H",
       "description": "Kaca 9H anti-spy & HD clear presisi edge-to-edge",
-      "image": "/images/tempered-glass.svg"
+      "image": "/images/tempered-glass.webp"
     },
     {
       "id": "powerbank-stand",
@@ -47,7 +47,7 @@
       "name": "Powerbank & Stand",
       "shortName": "Powerbank",
       "description": "MagSafe powerbank 10.000mAh & desk stand aluminium",
-      "image": "/images/powerbank-magsafe.svg"
+      "image": "/images/powerbank-magsafe.webp"
     }
   ],
   "deviceBrands": [
@@ -131,7 +131,7 @@
           "code": "BLK",
           "design": "Obsidian Matte",
           "colorHex": "#0f172a",
-          "image": "/images/case-matte-black.svg",
+          "image": "/images/case-matte-black.webp",
           "stock": 42
         },
         {
@@ -139,7 +139,7 @@
           "code": "COB",
           "design": "Cobalt Blue",
           "colorHex": "#2563eb",
-          "image": "/images/case-cobalt-blue.svg",
+          "image": "/images/case-cobalt-blue.webp",
           "stock": 26
         },
         {
@@ -147,7 +147,7 @@
           "code": "TIT",
           "design": "Titanium Gray",
           "colorHex": "#64748b",
-          "image": "/images/case-titanium-gray.svg",
+          "image": "/images/case-titanium-gray.webp",
           "stock": 7
         },
         {
@@ -155,7 +155,7 @@
           "code": "COR",
           "design": "Coral Rose",
           "colorHex": "#e11d48",
-          "image": "/images/case-rose-coral.svg",
+          "image": "/images/case-rose-coral.webp",
           "stock": 18
         }
       ],
@@ -205,7 +205,7 @@
           "code": "CLR",
           "design": "Ice Clear",
           "colorHex": "#93c5fd",
-          "image": "/images/case-clear-magsafe.svg",
+          "image": "/images/case-clear-magsafe.webp",
           "stock": 58
         },
         {
@@ -213,7 +213,7 @@
           "code": "SMK",
           "design": "Smoked Clear",
           "colorHex": "#334155",
-          "image": "/images/case-matte-black.svg",
+          "image": "/images/case-matte-black.webp",
           "stock": 14
         }
       ],
@@ -263,7 +263,7 @@
           "code": "SAG",
           "design": "Sage Green",
           "colorHex": "#4d7c6f",
-          "image": "/images/case-sage-green.svg",
+          "image": "/images/case-sage-green.webp",
           "stock": 31
         },
         {
@@ -271,7 +271,7 @@
           "code": "CRL",
           "design": "Coral Red",
           "colorHex": "#e11d48",
-          "image": "/images/case-rose-coral.svg",
+          "image": "/images/case-rose-coral.webp",
           "stock": 12
         },
         {
@@ -279,7 +279,7 @@
           "code": "CBL",
           "design": "Cobalt Blue",
           "colorHex": "#2563eb",
-          "image": "/images/case-cobalt-blue.svg",
+          "image": "/images/case-cobalt-blue.webp",
           "stock": 22
         }
       ],
@@ -325,7 +325,7 @@
           "code": "ARM",
           "design": "Titanium Armor",
           "colorHex": "#475569",
-          "image": "/images/case-titanium-gray.svg",
+          "image": "/images/case-titanium-gray.webp",
           "stock": 19
         },
         {
@@ -333,7 +333,7 @@
           "code": "STB",
           "design": "Stealth Black",
           "colorHex": "#0f172a",
-          "image": "/images/case-matte-black.svg",
+          "image": "/images/case-matte-black.webp",
           "stock": 6
         }
       ],
@@ -386,7 +386,7 @@
           "code": "BLK",
           "design": "Charcoal Black",
           "colorHex": "#0f172a",
-          "image": "/images/charger-gan-65w.svg",
+          "image": "/images/charger-gan-65w.webp",
           "stock": 35
         },
         {
@@ -394,7 +394,7 @@
           "code": "WHT",
           "design": "Arctic White",
           "colorHex": "#e2e8f0",
-          "image": "/images/charger-gan-30w.svg",
+          "image": "/images/charger-gan-30w.webp",
           "stock": 14
         }
       ],
@@ -447,7 +447,7 @@
           "code": "WHT",
           "design": "Glacier White",
           "colorHex": "#f1f5f9",
-          "image": "/images/charger-gan-30w.svg",
+          "image": "/images/charger-gan-30w.webp",
           "stock": 64
         },
         {
@@ -455,7 +455,7 @@
           "code": "BLK",
           "design": "Midnight Black",
           "colorHex": "#1e293b",
-          "image": "/images/charger-gan-65w.svg",
+          "image": "/images/charger-gan-65w.webp",
           "stock": 28
         }
       ],
@@ -506,7 +506,7 @@
           "code": "C12",
           "design": "Cobalt Braided 1.2m",
           "colorHex": "#2563eb",
-          "image": "/images/cable-braided-usbc.svg",
+          "image": "/images/cable-braided-usbc.webp",
           "stock": 88
         },
         {
@@ -514,7 +514,7 @@
           "code": "G20",
           "design": "Graphite Braided 2m",
           "colorHex": "#0f172a",
-          "image": "/images/cable-braided-usbc.svg",
+          "image": "/images/cable-braided-usbc.webp",
           "stock": 40
         }
       ],
@@ -552,7 +552,7 @@
           "code": "R12",
           "design": "Crimson Braided 1.2m",
           "colorHex": "#e11d48",
-          "image": "/images/cable-lightning.svg",
+          "image": "/images/cable-lightning.webp",
           "stock": 46
         },
         {
@@ -560,7 +560,7 @@
           "code": "B20",
           "design": "Obsidian Braided 2m",
           "colorHex": "#0f172a",
-          "image": "/images/cable-lightning.svg",
+          "image": "/images/cable-lightning.webp",
           "stock": 21
         }
       ],
@@ -613,7 +613,7 @@
           "code": "SPY",
           "design": "Anti-Spy 28°",
           "colorHex": "#0f172a",
-          "image": "/images/tempered-glass.svg",
+          "image": "/images/tempered-glass.webp",
           "stock": 94
         },
         {
@@ -621,7 +621,7 @@
           "code": "CLR",
           "design": "HD Clear Glossy",
           "colorHex": "#38bdf8",
-          "image": "/images/tempered-glass.svg",
+          "image": "/images/tempered-glass.webp",
           "stock": 76
         }
       ],
@@ -670,7 +670,7 @@
           "code": "BLK",
           "design": "Obsidian Matte",
           "colorHex": "#0f172a",
-          "image": "/images/powerbank-magsafe.svg",
+          "image": "/images/powerbank-magsafe.webp",
           "stock": 17
         },
         {
@@ -678,7 +678,7 @@
           "code": "COB",
           "design": "Steel Gray",
           "colorHex": "#475569",
-          "image": "/images/powerbank-magsafe.svg",
+          "image": "/images/powerbank-magsafe.webp",
           "stock": 9
         }
       ],
@@ -731,7 +731,7 @@
           "code": "SLV",
           "design": "Space Silver",
           "colorHex": "#94a3b8",
-          "image": "/images/stand-desk.svg",
+          "image": "/images/stand-desk.webp",
           "stock": 44
         },
         {
@@ -739,7 +739,7 @@
           "code": "CHR",
           "design": "Charcoal Gray",
           "colorHex": "#334155",
-          "image": "/images/stand-desk.svg",
+          "image": "/images/stand-desk.webp",
           "stock": 25
         }
       ],
@@ -808,7 +808,7 @@
       "name": "Paket Pro 3-in-1 (Case + GaN 65W + Kabel 100W)",
       "badge": "Paling Laris",
       "description": "Cocok untuk kerja & gaming. Satu paket lengkap isi daya cepat + proteksi penuh MagSafe.",
-      "image": "/images/bundle-pack.svg",
+      "image": "/images/bundle-pack.webp",
       "bundlePrice": 269000,
       "recommendedBrand": "Apple",
       "items": [
@@ -835,7 +835,7 @@
       "name": "Paket Harian Hemat (Case + GaN 30W + Kabel)",
       "badge": "Hemat Besar",
       "description": "Upgrade charger bawaan & casing bening anti-kuning untuk pemakaian harian ringan.",
-      "image": "/images/bundle-pack.svg",
+      "image": "/images/bundle-pack.webp",
       "bundlePrice": 179000,
       "recommendedBrand": "Apple",
       "items": [
@@ -861,7 +861,7 @@
       "name": "Paket Khusus iPhone 13 & 14 (Lightning PD)",
       "badge": "Khusus Lightning",
       "description": "Tidak perlu bingung cari kabel cocok. Lengkap casing MagSafe + GaN 30W + C-to-Lightning 27W.",
-      "image": "/images/bundle-pack.svg",
+      "image": "/images/bundle-pack.webp",
       "bundlePrice": 185000,
       "recommendedBrand": "Apple",
       "items": [
@@ -877,7 +877,7 @@
       "name": "Paket Full Protection (Case + Glass 9H + GaN 30W)",
       "badge": "Best Value",
       "description": "Perlindungan bodi + privasi layar anti-spy + fast charger dalam satu klik.",
-      "image": "/images/bundle-pack.svg",
+      "image": "/images/bundle-pack.webp",
       "bundlePrice": 165000,
       "recommendedBrand": "Samsung",
       "items": [

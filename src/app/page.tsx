@@ -98,7 +98,7 @@ export default function HomePage() {
         <div className="lg:col-span-6">
           <div className="relative overflow-hidden rounded-3xl border border-border bg-slate-900 shadow-lg">
             <Image
-              src="/images/hero-showcase.svg"
+              src="/images/hero-showcase.webp"
               alt="Koleksi casing MagSafe dan charger GaN 65W CaseVault ID"
               width={800}
               height={600}
