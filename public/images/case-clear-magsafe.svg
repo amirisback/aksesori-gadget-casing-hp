@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eff6ff"/>
+      <stop offset="1" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="185" y1="84" x2="415" y2="516" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="0.5" stop-color="#e0f2fe" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#bfdbfe" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg)"/>
+  <ellipse cx="300" cy="526" rx="116" ry="18" fill="#1e3a8a" fill-opacity="0.12"/>
+  <rect x="184" y="82" width="232" height="436" rx="44" fill="url(#glass)" stroke="#93c5fd" stroke-width="4"/>
+  <path d="M210 120L365 480" stroke="#ffffff" stroke-width="26" stroke-opacity="0.55" stroke-linecap="round"/>
+  <rect x="206" y="108" width="110" height="114" rx="26" fill="#ffffff" fill-opacity="0.7" stroke="#93c5fd" stroke-width="3"/>
+  <circle cx="238" cy="140" r="18" fill="#e2e8f0" stroke="#64748b" stroke-width="2.5"/>
+  <circle cx="238" cy="190" r="18" fill="#e2e8f0" stroke="#64748b" stroke-width="2.5"/>
+  <circle cx="286" cy="165" r="18" fill="#e2e8f0" stroke="#64748b" stroke-width="2.5"/>
+  <circle cx="300" cy="340" r="54" stroke="#ffffff" stroke-width="11"/>
+  <circle cx="300" cy="340" r="54" stroke="#2563eb" stroke-opacity="0.3" stroke-width="2"/>
+  <rect x="295" y="408" width="10" height="36" rx="5" fill="#ffffff"/>
+  <rect x="248" y="476" width="104" height="7" rx="3.5" fill="#2563eb" fill-opacity="0.65"/>
+  <text x="300" y="566" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a" letter-spacing="1">CRYSTAL CLEAR MAGSAFE</text>
+</svg>

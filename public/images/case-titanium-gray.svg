@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="case" x1="184" y1="82" x2="416" y2="518" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#64748b"/>
+      <stop offset="1" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg)"/>
+  <ellipse cx="300" cy="526" rx="118" ry="18" fill="#0f172a" fill-opacity="0.16"/>
+  <rect x="184" y="82" width="232" height="436" rx="40" fill="url(#case)" stroke="#1e293b" stroke-width="5"/>
+  <path d="M184 252L416 206" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M184 420L416 374" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="206" y="108" width="110" height="114" rx="22" fill="#1e293b" stroke="#94a3b8" stroke-width="2.5"/>
+  <circle cx="238" cy="140" r="18" fill="#0f172a" stroke="#cbd5e1" stroke-width="2.5"/>
+  <circle cx="238" cy="190" r="18" fill="#0f172a" stroke="#cbd5e1" stroke-width="2.5"/>
+  <circle cx="286" cy="165" r="18" fill="#0f172a" stroke="#cbd5e1" stroke-width="2.5"/>
+  <circle cx="300" cy="340" r="54" stroke="#f1f5f9" stroke-opacity="0.72" stroke-width="9" stroke-dasharray="18 8"/>
+  <text x="300" y="566" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e293b" letter-spacing="1">TITANIUM RUGGED SHIELD</text>
+</svg>

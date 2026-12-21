@@ -1,0 +1,1043 @@
+{
+  "brand": {
+    "name": "CaseVault ID",
+    "tagline": "Casing HP & Charger GaN Presisi — Checkout Otomatis 24 Jam",
+    "whatsapp": "6281290004422",
+    "email": "cs@casevault.id",
+    "address": "Ruko Tech Hub Blok B12, Jl. Tanjung Duren Raya, Jakarta Barat 11470",
+    "serviceHours": "Senin – Minggu, 08.00 – 22.00 WIB",
+    "cutoffHour": "Order sebelum 17.00 WIB dikirim hari yang sama"
+  },
+  "categories": [
+    {
+      "id": "casing-hp",
+      "slug": "casing-hp",
+      "name": "Casing HP",
+      "shortName": "Casing",
+      "description": "MagSafe, matte anti-sidik jari & armor anti-drop",
+      "image": "/images/case-matte-black.svg"
+    },
+    {
+      "id": "charger-gan",
+      "slug": "charger-gan",
+      "name": "Charger GaN",
+      "shortName": "Charger GaN",
+      "description": "Fast charging PD 30W–65W ringkas & dingin",
+      "image": "/images/charger-gan-65w.svg"
+    },
+    {
+      "id": "kabel-data",
+      "slug": "kabel-data",
+      "name": "Kabel Data",
+      "shortName": "Kabel",
+      "description": "Braided nylon 100W USB-C & Lightning MFi",
+      "image": "/images/cable-braided-usbc.svg"
+    },
+    {
+      "id": "tempered-glass",
+      "slug": "tempered-glass",
+      "name": "Tempered Glass",
+      "shortName": "Glass 9H",
+      "description": "Kaca 9H anti-spy & HD clear presisi edge-to-edge",
+      "image": "/images/tempered-glass.svg"
+    },
+    {
+      "id": "powerbank-stand",
+      "slug": "powerbank-stand",
+      "name": "Powerbank & Stand",
+      "shortName": "Powerbank",
+      "description": "MagSafe powerbank 10.000mAh & desk stand aluminium",
+      "image": "/images/powerbank-magsafe.svg"
+    }
+  ],
+  "deviceBrands": [
+    {
+      "brand": "Apple",
+      "code": "APL",
+      "models": [
+        { "id": "iphone-13", "label": "iPhone 13", "code": "IP13", "port": "Lightning" },
+        { "id": "iphone-14", "label": "iPhone 14", "code": "IP14", "port": "Lightning" },
+        { "id": "iphone-15", "label": "iPhone 15", "code": "IP15", "port": "USB-C" },
+        { "id": "iphone-15-pro", "label": "iPhone 15 Pro", "code": "IP15P", "port": "USB-C" },
+        { "id": "iphone-16", "label": "iPhone 16", "code": "IP16", "port": "USB-C" },
+        { "id": "iphone-16-pro", "label": "iPhone 16 Pro", "code": "IP16P", "port": "USB-C" },
+        { "id": "iphone-16-pro-max", "label": "iPhone 16 Pro Max", "code": "IP16PM", "port": "USB-C" }
+      ]
+    },
+    {
+      "brand": "Samsung",
+      "code": "SAM",
+      "models": [
+        { "id": "galaxy-s24", "label": "Galaxy S24", "code": "S24", "port": "USB-C" },
+        { "id": "galaxy-s24-ultra", "label": "Galaxy S24 Ultra", "code": "S24U", "port": "USB-C" },
+        { "id": "galaxy-a55", "label": "Galaxy A55", "code": "A55", "port": "USB-C" }
+      ]
+    },
+    {
+      "brand": "Xiaomi",
+      "code": "XIA",
+      "models": [
+        { "id": "xiaomi-14", "label": "Xiaomi 14", "code": "XM14", "port": "USB-C" },
+        { "id": "redmi-note-13-pro", "label": "Redmi Note 13 Pro", "code": "RN13P", "port": "USB-C" }
+      ]
+    },
+    {
+      "brand": "OPPO",
+      "code": "OPP",
+      "models": [
+        { "id": "oppo-reno-12", "label": "Reno 12", "code": "RN12", "port": "USB-C" },
+        { "id": "oppo-a79-5g", "label": "A79 5G", "code": "A79", "port": "USB-C" }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-armor-matte",
+      "slug": "armor-matte-magsafe-case",
+      "skuPrefix": "CV-AM",
+      "name": "Armor Matte MagSafe Case",
+      "subtitle": "Anti-sidik jari, magnet N52 kuat, proteksi sudut air-pocket 2.5m",
+      "categoryId": "casing-hp",
+      "price": 89000,
+      "originalPrice": 149000,
+      "rating": 4.9,
+      "soldCount": 4280,
+      "weightGram": 95,
+      "isBestSeller": true,
+      "isUniversal": false,
+      "compatibleModels": [
+        "iphone-13",
+        "iphone-14",
+        "iphone-15",
+        "iphone-15-pro",
+        "iphone-16",
+        "iphone-16-pro",
+        "iphone-16-pro-max",
+        "galaxy-s24",
+        "galaxy-s24-ultra",
+        "galaxy-a55",
+        "xiaomi-14",
+        "redmi-note-13-pro"
+      ],
+      "features": [
+        "Magnet N52 presisi untuk charger & dompet MagSafe",
+        "Lapisan matte oleophobic tahan minyak & sidik jari",
+        "Bezel kamera terangkat 1.8mm anti gores meja",
+        "Tombol metal clicky dengan respons taktil tinggi"
+      ],
+      "variants": [
+        {
+          "id": "obsidian-black",
+          "code": "BLK",
+          "design": "Obsidian Matte",
+          "colorHex": "#0f172a",
+          "image": "/images/case-matte-black.svg",
+          "stock": 42
+        },
+        {
+          "id": "cobalt-blue",
+          "code": "COB",
+          "design": "Cobalt Blue",
+          "colorHex": "#2563eb",
+          "image": "/images/case-cobalt-blue.svg",
+          "stock": 26
+        },
+        {
+          "id": "titanium-gray",
+          "code": "TIT",
+          "design": "Titanium Gray",
+          "colorHex": "#64748b",
+          "image": "/images/case-titanium-gray.svg",
+          "stock": 7
+        },
+        {
+          "id": "coral-rose",
+          "code": "COR",
+          "design": "Coral Rose",
+          "colorHex": "#e11d48",
+          "image": "/images/case-rose-coral.svg",
+          "stock": 18
+        }
+      ],
+      "specs": {
+        "Material": "PC Translucent Matte + TPU Bumper",
+        "Ketebalan": "1.6 mm",
+        "Standar Jatuh": "Drop-Test 2.5 meter",
+        "Garansi": "Tukar Baru 30 Hari"
+      }
+    },
+    {
+      "id": "prod-crystal-clear",
+      "slug": "crystal-clear-magsafe-case",
+      "skuPrefix": "CV-CC",
+      "name": "Crystal Clear MagSafe Anti-Yellow",
+      "subtitle": "Bening kristal 99.9% dengan lapisan UV anti-menguning 12 bulan",
+      "categoryId": "casing-hp",
+      "price": 79000,
+      "originalPrice": 129000,
+      "rating": 4.8,
+      "soldCount": 3150,
+      "weightGram": 85,
+      "isBestSeller": true,
+      "isUniversal": false,
+      "compatibleModels": [
+        "iphone-13",
+        "iphone-14",
+        "iphone-15",
+        "iphone-15-pro",
+        "iphone-16",
+        "iphone-16-pro",
+        "iphone-16-pro-max",
+        "galaxy-s24",
+        "galaxy-s24-ultra",
+        "oppo-reno-12",
+        "oppo-a79-5g"
+      ],
+      "features": [
+        "Panel belakang Acrylic German-grade bebas kuning",
+        "Ring magnet putih rapi sejajar aksesoris MagSafe",
+        "Pinggiran slim nyaman digenggam satu tangan",
+        "Presisi cutout speaker & port USB-C / Lightning"
+      ],
+      "variants": [
+        {
+          "id": "ice-clear",
+          "code": "CLR",
+          "design": "Ice Clear",
+          "colorHex": "#93c5fd",
+          "image": "/images/case-clear-magsafe.svg",
+          "stock": 58
+        },
+        {
+          "id": "smoked-black",
+          "code": "SMK",
+          "design": "Smoked Clear",
+          "colorHex": "#334155",
+          "image": "/images/case-matte-black.svg",
+          "stock": 14
+        }
+      ],
+      "specs": {
+        "Material": "Hard Acrylic + Anti-UV TPU",
+        "Ketebalan": "1.5 mm",
+        "Garansi": "Anti-Kuning 12 Bulan",
+        "Kompatibel Wireless": "Ya (MagSafe & Qi2)"
+      }
+    },
+    {
+      "id": "prod-liquid-silicone",
+      "slug": "liquid-silicone-soft-touch-case",
+      "skuPrefix": "CV-LS",
+      "name": "Liquid Silicone Soft-Touch Case",
+      "subtitle": "Grip lembut velvet dengan lapisan microfiber dalam anti-lecet",
+      "categoryId": "casing-hp",
+      "price": 69000,
+      "originalPrice": 115000,
+      "rating": 4.9,
+      "soldCount": 2740,
+      "weightGram": 80,
+      "isBestSeller": false,
+      "isUniversal": false,
+      "compatibleModels": [
+        "iphone-13",
+        "iphone-14",
+        "iphone-15",
+        "iphone-15-pro",
+        "iphone-16",
+        "iphone-16-pro",
+        "galaxy-a55",
+        "xiaomi-14",
+        "redmi-note-13-pro",
+        "oppo-reno-12",
+        "oppo-a79-5g"
+      ],
+      "features": [
+        "Silikon cair halus bebas debu & mudah dilap",
+        "Lapisan dalam microfiber melindungi bodi kaca",
+        "Pilihan warna clean aesthetic harian",
+        "Support wireless charging tanpa lepas case"
+      ],
+      "variants": [
+        {
+          "id": "sage-green",
+          "code": "SAG",
+          "design": "Sage Green",
+          "colorHex": "#4d7c6f",
+          "image": "/images/case-sage-green.svg",
+          "stock": 31
+        },
+        {
+          "id": "coral-red",
+          "code": "CRL",
+          "design": "Coral Red",
+          "colorHex": "#e11d48",
+          "image": "/images/case-rose-coral.svg",
+          "stock": 12
+        },
+        {
+          "id": "cobalt-matte",
+          "code": "CBL",
+          "design": "Cobalt Blue",
+          "colorHex": "#2563eb",
+          "image": "/images/case-cobalt-blue.svg",
+          "stock": 22
+        }
+      ],
+      "specs": {
+        "Material": "Food-Grade Liquid Silicone",
+        "Lapisan Dalam": "Soft Microfiber",
+        "Ketebalan": "1.8 mm",
+        "Garansi": "Tukar Baru 30 Hari"
+      }
+    },
+    {
+      "id": "prod-titanium-shield",
+      "slug": "titanium-rugged-shield-case",
+      "skuPrefix": "CV-TS",
+      "name": "Titanium Rugged Shield Case",
+      "subtitle": "Frame proteksi ganda standar militer untuk outdoor & mobilitas tinggi",
+      "categoryId": "casing-hp",
+      "price": 119000,
+      "originalPrice": 179000,
+      "rating": 4.9,
+      "soldCount": 1490,
+      "weightGram": 120,
+      "isBestSeller": false,
+      "isUniversal": false,
+      "compatibleModels": [
+        "iphone-15-pro",
+        "iphone-16-pro",
+        "iphone-16-pro-max",
+        "galaxy-s24",
+        "galaxy-s24-ultra",
+        "galaxy-a55",
+        "xiaomi-14"
+      ],
+      "features": [
+        "Sertifikasi MIL-STD-810G sudut bumper reinforced",
+        "Grip samping bertekstur anti-selip saat berkendara",
+        "Kompatibel charger magnetik & tripod MagSafe",
+        "Frame kamera metal alloy anodized"
+      ],
+      "variants": [
+        {
+          "id": "titanium-armor",
+          "code": "ARM",
+          "design": "Titanium Armor",
+          "colorHex": "#475569",
+          "image": "/images/case-titanium-gray.svg",
+          "stock": 19
+        },
+        {
+          "id": "stealth-black",
+          "code": "STB",
+          "design": "Stealth Black",
+          "colorHex": "#0f172a",
+          "image": "/images/case-matte-black.svg",
+          "stock": 6
+        }
+      ],
+      "specs": {
+        "Material": "Alloy Frame + Dual-Layer PC/TPU",
+        "Standar Jatuh": "MIL-STD-810G (3.5m)",
+        "Berat Case": "42 gram",
+        "Garansi": "12 Bulan"
+      }
+    },
+    {
+      "id": "prod-gan-65w",
+      "slug": "voltcore-gan-65w-dual-usbc",
+      "skuPrefix": "CV-G65",
+      "name": "VoltCore GaN 65W Dual USB-C",
+      "subtitle": "Isi daya iPhone, Android & laptop sekaligus dalam satu kepala ringkas",
+      "categoryId": "charger-gan",
+      "price": 189000,
+      "originalPrice": 299000,
+      "rating": 4.9,
+      "soldCount": 3890,
+      "weightGram": 145,
+      "isBestSeller": true,
+      "isUniversal": true,
+      "compatibleModels": [
+        "iphone-13",
+        "iphone-14",
+        "iphone-15",
+        "iphone-15-pro",
+        "iphone-16",
+        "iphone-16-pro",
+        "iphone-16-pro-max",
+        "galaxy-s24",
+        "galaxy-s24-ultra",
+        "galaxy-a55",
+        "xiaomi-14",
+        "redmi-note-13-pro",
+        "oppo-reno-12",
+        "oppo-a79-5g"
+      ],
+      "features": [
+        "Teknologi GaN III: 45% lebih kecil & suhu stabil",
+        "Dual Port USB-C mendukung PD 3.0 & PPS 45W Samsung",
+        "Proteksi 7-lapis: over-voltage, short-circuit & thermal",
+        "Plug EU Indonesia kokoh tidak goyang di stopkontak"
+      ],
+      "variants": [
+        {
+          "id": "obsidian-65w",
+          "code": "BLK",
+          "design": "Charcoal Black",
+          "colorHex": "#0f172a",
+          "image": "/images/charger-gan-65w.svg",
+          "stock": 35
+        },
+        {
+          "id": "arctic-65w",
+          "code": "WHT",
+          "design": "Arctic White",
+          "colorHex": "#e2e8f0",
+          "image": "/images/charger-gan-30w.svg",
+          "stock": 14
+        }
+      ],
+      "specs": {
+        "Output Maksimal": "65W (45W + 20W Dual Mode)",
+        "Protokol": "PD 3.0 / PPS / QC 4.0+",
+        "Port": "2x USB-C",
+        "Garansi": "Resmi 18 Bulan Tukar Baru"
+      }
+    },
+    {
+      "id": "prod-gan-30w",
+      "slug": "voltmini-gan-30w-pd",
+      "skuPrefix": "CV-G30",
+      "name": "VoltMini GaN 30W PD Fast Charger",
+      "subtitle": "Ukuran sejempol, charge 0% ke 55% dalam 30 menit tanpa panas",
+      "categoryId": "charger-gan",
+      "price": 99000,
+      "originalPrice": 159000,
+      "rating": 4.8,
+      "soldCount": 5120,
+      "weightGram": 85,
+      "isBestSeller": true,
+      "isUniversal": true,
+      "compatibleModels": [
+        "iphone-13",
+        "iphone-14",
+        "iphone-15",
+        "iphone-15-pro",
+        "iphone-16",
+        "iphone-16-pro",
+        "iphone-16-pro-max",
+        "galaxy-s24",
+        "galaxy-s24-ultra",
+        "galaxy-a55",
+        "xiaomi-14",
+        "redmi-note-13-pro",
+        "oppo-reno-12",
+        "oppo-a79-5g"
+      ],
+      "features": [
+        "Optimal untuk iPhone 13-16 Pro Max (27W-30W peak)",
+        "Dukungan Samsung Super Fast Charging 25W (PPS)",
+        "Ringkas masuk saku celana & pouch harian",
+        "Smart chip otomatis menyesuaikan arus baterai"
+      ],
+      "variants": [
+        {
+          "id": "white-30w",
+          "code": "WHT",
+          "design": "Glacier White",
+          "colorHex": "#f1f5f9",
+          "image": "/images/charger-gan-30w.svg",
+          "stock": 64
+        },
+        {
+          "id": "midnight-30w",
+          "code": "BLK",
+          "design": "Midnight Black",
+          "colorHex": "#1e293b",
+          "image": "/images/charger-gan-65w.svg",
+          "stock": 28
+        }
+      ],
+      "specs": {
+        "Output Maksimal": "30W PD 3.0 + PPS",
+        "Dimensi": "32 x 32 x 38 mm",
+        "Port": "1x USB-C",
+        "Garansi": "Resmi 12 Bulan"
+      }
+    },
+    {
+      "id": "prod-cable-usbc",
+      "slug": "kabel-braided-usbc-100w",
+      "skuPrefix": "CV-C100",
+      "name": "Kabel Braided USB-C to C 100W",
+      "subtitle": "Anyaman nylon anti-kusut tahan 25.000x tekukan, E-Marker Chip 5A",
+      "categoryId": "kabel-data",
+      "price": 45000,
+      "originalPrice": 79000,
+      "rating": 4.9,
+      "soldCount": 6840,
+      "weightGram": 60,
+      "isBestSeller": true,
+      "isUniversal": false,
+      "compatibleModels": [
+        "iphone-15",
+        "iphone-15-pro",
+        "iphone-16",
+        "iphone-16-pro",
+        "iphone-16-pro-max",
+        "galaxy-s24",
+        "galaxy-s24-ultra",
+        "galaxy-a55",
+        "xiaomi-14",
+        "redmi-note-13-pro",
+        "oppo-reno-12",
+        "oppo-a79-5g"
+      ],
+      "features": [
+        "Mendukung pengisian cepat hingga 100W (20V/5A)",
+        "Konektor aluminium anodized anti-patah",
+        "Gratis velcro strap agar rapi di tas",
+        "Transfer data stabil 480 Mbps"
+      ],
+      "variants": [
+        {
+          "id": "cobalt-1-2m",
+          "code": "C12",
+          "design": "Cobalt Braided 1.2m",
+          "colorHex": "#2563eb",
+          "image": "/images/cable-braided-usbc.svg",
+          "stock": 88
+        },
+        {
+          "id": "graphite-2m",
+          "code": "G20",
+          "design": "Graphite Braided 2m",
+          "colorHex": "#0f172a",
+          "image": "/images/cable-braided-usbc.svg",
+          "stock": 40
+        }
+      ],
+      "specs": {
+        "Daya Maksimal": "100W PD (Chip E-Marker)",
+        "Konektor": "USB-C to USB-C",
+        "Material": "Double-Braided Nylon",
+        "Garansi": "12 Bulan Tukar Baru"
+      }
+    },
+    {
+      "id": "prod-cable-lightning",
+      "slug": "kabel-braided-usbc-lightning-mfi",
+      "skuPrefix": "CV-CL27",
+      "name": "Kabel Braided C-to-Lightning 27W",
+      "subtitle": "Chip stabil anti-notif 'Aksesori Tidak Didukung' untuk iPhone 13 & 14",
+      "categoryId": "kabel-data",
+      "price": 55000,
+      "originalPrice": 95000,
+      "rating": 4.8,
+      "soldCount": 3420,
+      "weightGram": 60,
+      "isBestSeller": false,
+      "isUniversal": false,
+      "compatibleModels": ["iphone-13", "iphone-14"],
+      "features": [
+        "Khusus iPhone 13/14 series & iPad port Lightning",
+        "Fast charging PD 27W aman untuk kesehatan baterai",
+        "Anyaman nylon tebal tahan gigitan & tarikan",
+        "Ujung SR panjang mencegah putus di pangkal"
+      ],
+      "variants": [
+        {
+          "id": "crimson-1-2m",
+          "code": "R12",
+          "design": "Crimson Braided 1.2m",
+          "colorHex": "#e11d48",
+          "image": "/images/cable-lightning.svg",
+          "stock": 46
+        },
+        {
+          "id": "obsidian-2m",
+          "code": "B20",
+          "design": "Obsidian Braided 2m",
+          "colorHex": "#0f172a",
+          "image": "/images/cable-lightning.svg",
+          "stock": 21
+        }
+      ],
+      "specs": {
+        "Daya Maksimal": "27W PD Fast Charge",
+        "Konektor": "USB-C to Lightning",
+        "Kompatibilitas": "iPhone 13 / 14 Series",
+        "Garansi": "12 Bulan Tukar Baru"
+      }
+    },
+    {
+      "id": "prod-tempered-glass",
+      "slug": "tempered-glass-9h-anti-spy",
+      "skuPrefix": "CV-TG9",
+      "name": "Tempered Glass 9H Privacy Anti-Spy",
+      "subtitle": "Layar tetap tajam dari depan, gelap total dari sudut 28° samping",
+      "categoryId": "tempered-glass",
+      "price": 39000,
+      "originalPrice": 69000,
+      "rating": 4.8,
+      "soldCount": 7910,
+      "weightGram": 50,
+      "isBestSeller": true,
+      "isUniversal": false,
+      "compatibleModels": [
+        "iphone-13",
+        "iphone-14",
+        "iphone-15",
+        "iphone-15-pro",
+        "iphone-16",
+        "iphone-16-pro",
+        "iphone-16-pro-max",
+        "galaxy-s24",
+        "galaxy-s24-ultra",
+        "galaxy-a55",
+        "xiaomi-14",
+        "redmi-note-13-pro",
+        "oppo-reno-12",
+        "oppo-a79-5g"
+      ],
+      "features": [
+        "Termasuk tray applicator mudah pasang bebas gelembung",
+        "Coating oleophobic licin untuk scrolling & gaming",
+        "Case-friendly tidak mengangkat pinggir casing",
+        "Kaca aluminosilicate kekerasan 9H anti-retak"
+      ],
+      "variants": [
+        {
+          "id": "privacy-antispy",
+          "code": "SPY",
+          "design": "Anti-Spy 28°",
+          "colorHex": "#0f172a",
+          "image": "/images/tempered-glass.svg",
+          "stock": 94
+        },
+        {
+          "id": "hd-clear",
+          "code": "CLR",
+          "design": "HD Clear Glossy",
+          "colorHex": "#38bdf8",
+          "image": "/images/tempered-glass.svg",
+          "stock": 76
+        }
+      ],
+      "specs": {
+        "Ketebalan": "0.33 mm",
+        "Kekerasan": "9H Aluminosilicate",
+        "Isi Paket": "1x Glass + Tray + Tisu Alkohol",
+        "Fitur": "Anti-Bubble Auto-Adhesive"
+      }
+    },
+    {
+      "id": "prod-powerbank-magsafe",
+      "slug": "magsnap-powerbank-10000mah",
+      "skuPrefix": "CV-PB10",
+      "name": "MagSnap PowerBank 10.000mAh 20W",
+      "subtitle": "Tempel magnet wireless 15W atau colok kabel USB-C PD 20W super cepat",
+      "categoryId": "powerbank-stand",
+      "price": 249000,
+      "originalPrice": 379000,
+      "rating": 4.9,
+      "soldCount": 1820,
+      "weightGram": 215,
+      "isBestSeller": false,
+      "isUniversal": true,
+      "compatibleModels": [
+        "iphone-13",
+        "iphone-14",
+        "iphone-15",
+        "iphone-15-pro",
+        "iphone-16",
+        "iphone-16-pro",
+        "iphone-16-pro-max",
+        "galaxy-s24",
+        "galaxy-s24-ultra",
+        "xiaomi-14"
+      ],
+      "features": [
+        "Aman dibawa masuk kabin pesawat (37Wh)",
+        "Magnet N52 tidak mudah lepas di saku",
+        "Pass-through charging & indikator LED 4 titik",
+        "Body tipis matte soft-touch anti-baret kamera"
+      ],
+      "variants": [
+        {
+          "id": "obsidian-pb",
+          "code": "BLK",
+          "design": "Obsidian Matte",
+          "colorHex": "#0f172a",
+          "image": "/images/powerbank-magsafe.svg",
+          "stock": 17
+        },
+        {
+          "id": "cobalt-pb",
+          "code": "COB",
+          "design": "Steel Gray",
+          "colorHex": "#475569",
+          "image": "/images/powerbank-magsafe.svg",
+          "stock": 9
+        }
+      ],
+      "specs": {
+        "Kapasitas": "10.000mAh (37Wh)",
+        "Wireless Output": "15W Qi2 / MagSafe",
+        "Wired Output": "USB-C PD 20W",
+        "Garansi": "12 Bulan Resmi"
+      }
+    },
+    {
+      "id": "prod-desk-stand",
+      "slug": "foldable-aluminum-desk-stand",
+      "skuPrefix": "CV-DS1",
+      "name": "Foldable Aluminum Desk Stand",
+      "subtitle": "Penyangga meja kerja & meeting 360° dengan engsel metal super kokoh",
+      "categoryId": "powerbank-stand",
+      "price": 75000,
+      "originalPrice": 119000,
+      "rating": 4.8,
+      "soldCount": 2190,
+      "weightGram": 190,
+      "isBestSeller": false,
+      "isUniversal": true,
+      "compatibleModels": [
+        "iphone-13",
+        "iphone-14",
+        "iphone-15",
+        "iphone-15-pro",
+        "iphone-16",
+        "iphone-16-pro",
+        "iphone-16-pro-max",
+        "galaxy-s24",
+        "galaxy-s24-ultra",
+        "galaxy-a55",
+        "xiaomi-14",
+        "redmi-note-13-pro",
+        "oppo-reno-12",
+        "oppo-a79-5g"
+      ],
+      "features": [
+        "Tinggi & sudut kemiringan bebas diatur (ergonomis)",
+        "Lubang bawah khusus agar bisa sambil charging",
+        "Pad silikon anti-selip menjaga bodi HP",
+        "Lipat rata mudah masuk tas laptop"
+      ],
+      "variants": [
+        {
+          "id": "silver-alu",
+          "code": "SLV",
+          "design": "Space Silver",
+          "colorHex": "#94a3b8",
+          "image": "/images/stand-desk.svg",
+          "stock": 44
+        },
+        {
+          "id": "charcoal-alu",
+          "code": "CHR",
+          "design": "Charcoal Gray",
+          "colorHex": "#334155",
+          "image": "/images/stand-desk.svg",
+          "stock": 25
+        }
+      ],
+      "specs": {
+        "Material": "CNC Aluminum Alloy + Silicone",
+        "Kapasitas Beban": "Hingga 1.2 kg",
+        "Dimensi Lipat": "110 x 68 x 18 mm",
+        "Garansi": "6 Bulan"
+      }
+    }
+  ],
+  "flashSale": {
+    "sessionCode": "FS-MALAM-2026",
+    "title": "Flash Sale Kilat Hari Ini",
+    "subtitle": "Harga spesial kuota terbatas — reset otomatis setiap hari",
+    "defaultEndIso": "2026-12-22T15:00:00Z",
+    "items": [
+      {
+        "productId": "prod-armor-matte",
+        "variantId": "obsidian-black",
+        "flashPrice": 59000,
+        "quotaTotal": 80,
+        "quotaSold": 63
+      },
+      {
+        "productId": "prod-gan-65w",
+        "variantId": "obsidian-65w",
+        "flashPrice": 149000,
+        "quotaTotal": 50,
+        "quotaSold": 41
+      },
+      {
+        "productId": "prod-cable-usbc",
+        "variantId": "cobalt-1-2m",
+        "flashPrice": 29000,
+        "quotaTotal": 120,
+        "quotaSold": 98
+      },
+      {
+        "productId": "prod-tempered-glass",
+        "variantId": "privacy-antispy",
+        "flashPrice": 24000,
+        "quotaTotal": 150,
+        "quotaSold": 129
+      },
+      {
+        "productId": "prod-powerbank-magsafe",
+        "variantId": "obsidian-pb",
+        "flashPrice": 199000,
+        "quotaTotal": 30,
+        "quotaSold": 22
+      },
+      {
+        "productId": "prod-crystal-clear",
+        "variantId": "ice-clear",
+        "flashPrice": 49000,
+        "quotaTotal": 90,
+        "quotaSold": 68
+      }
+    ]
+  },
+  "bundles": [
+    {
+      "id": "bundle-pro-max",
+      "slug": "paket-pro-gan65-kabel-case",
+      "name": "Paket Pro 3-in-1 (Case + GaN 65W + Kabel 100W)",
+      "badge": "Paling Laris",
+      "description": "Cocok untuk kerja & gaming. Satu paket lengkap isi daya cepat + proteksi penuh MagSafe.",
+      "image": "/images/bundle-pack.svg",
+      "bundlePrice": 269000,
+      "recommendedBrand": "Apple",
+      "items": [
+        { "productId": "prod-armor-matte", "variantId": "obsidian-black", "qty": 1 },
+        { "productId": "prod-gan-65w", "variantId": "obsidian-65w", "qty": 1 },
+        { "productId": "prod-cable-usbc", "variantId": "cobalt-1-2m", "qty": 1 }
+      ],
+      "compatibleModels": [
+        "iphone-15",
+        "iphone-15-pro",
+        "iphone-16",
+        "iphone-16-pro",
+        "iphone-16-pro-max",
+        "galaxy-s24",
+        "galaxy-s24-ultra",
+        "galaxy-a55",
+        "xiaomi-14",
+        "redmi-note-13-pro"
+      ]
+    },
+    {
+      "id": "bundle-daily-lite",
+      "slug": "paket-harian-case-gan30-kabel",
+      "name": "Paket Harian Hemat (Case + GaN 30W + Kabel)",
+      "badge": "Hemat Besar",
+      "description": "Upgrade charger bawaan & casing bening anti-kuning untuk pemakaian harian ringan.",
+      "image": "/images/bundle-pack.svg",
+      "bundlePrice": 179000,
+      "recommendedBrand": "Apple",
+      "items": [
+        { "productId": "prod-crystal-clear", "variantId": "ice-clear", "qty": 1 },
+        { "productId": "prod-gan-30w", "variantId": "white-30w", "qty": 1 },
+        { "productId": "prod-cable-usbc", "variantId": "cobalt-1-2m", "qty": 1 }
+      ],
+      "compatibleModels": [
+        "iphone-15",
+        "iphone-15-pro",
+        "iphone-16",
+        "iphone-16-pro",
+        "iphone-16-pro-max",
+        "galaxy-s24",
+        "galaxy-s24-ultra",
+        "oppo-reno-12",
+        "oppo-a79-5g"
+      ]
+    },
+    {
+      "id": "bundle-iphone-classic",
+      "slug": "paket-iphone-13-14-lightning",
+      "name": "Paket Khusus iPhone 13 & 14 (Lightning PD)",
+      "badge": "Khusus Lightning",
+      "description": "Tidak perlu bingung cari kabel cocok. Lengkap casing MagSafe + GaN 30W + C-to-Lightning 27W.",
+      "image": "/images/bundle-pack.svg",
+      "bundlePrice": 185000,
+      "recommendedBrand": "Apple",
+      "items": [
+        { "productId": "prod-armor-matte", "variantId": "obsidian-black", "qty": 1 },
+        { "productId": "prod-gan-30w", "variantId": "white-30w", "qty": 1 },
+        { "productId": "prod-cable-lightning", "variantId": "crimson-1-2m", "qty": 1 }
+      ],
+      "compatibleModels": ["iphone-13", "iphone-14"]
+    },
+    {
+      "id": "bundle-desk-travel",
+      "slug": "paket-protection-case-glass-charger",
+      "name": "Paket Full Protection (Case + Glass 9H + GaN 30W)",
+      "badge": "Best Value",
+      "description": "Perlindungan bodi + privasi layar anti-spy + fast charger dalam satu klik.",
+      "image": "/images/bundle-pack.svg",
+      "bundlePrice": 165000,
+      "recommendedBrand": "Samsung",
+      "items": [
+        { "productId": "prod-liquid-silicone", "variantId": "sage-green", "qty": 1 },
+        { "productId": "prod-tempered-glass", "variantId": "privacy-antispy", "qty": 1 },
+        { "productId": "prod-gan-30w", "variantId": "white-30w", "qty": 1 }
+      ],
+      "compatibleModels": [
+        "iphone-13",
+        "iphone-14",
+        "iphone-15",
+        "iphone-15-pro",
+        "iphone-16",
+        "iphone-16-pro",
+        "galaxy-a55",
+        "xiaomi-14",
+        "redmi-note-13-pro",
+        "oppo-reno-12",
+        "oppo-a79-5g"
+      ]
+    }
+  ],
+  "shipping": {
+    "zones": [
+      { "id": "jabodetabek", "label": "Jabodetabek", "multiplier": 1, "etaReguler": "1–2 hari kerja" },
+      { "id": "jawa-besar", "label": "Bandung / Surabaya / Semarang", "multiplier": 1.35, "etaReguler": "2–3 hari kerja" },
+      { "id": "jawa-lain", "label": "Kota Lain di Pulau Jawa", "multiplier": 1.6, "etaReguler": "2–4 hari kerja" },
+      { "id": "luar-jawa", "label": "Luar Pulau Jawa (Sumatra/Bali/Kalimantan/Sulawesi)", "multiplier": 2.2, "etaReguler": "3–6 hari kerja" }
+    ],
+    "methods": [
+      {
+        "id": "instan",
+        "name": "Instan",
+        "courier": "GoSend / GrabExpress",
+        "eta": "Tiba 2–3 jam (khusus Jabodetabek)",
+        "baseCost": 25000,
+        "onlyZones": ["jabodetabek"]
+      },
+      {
+        "id": "same-day",
+        "name": "Same Day",
+        "courier": "GoSend Same Day / Paxel",
+        "eta": "Tiba hari yang sama s.d. 21.00",
+        "baseCost": 15000,
+        "onlyZones": ["jabodetabek", "jawa-besar"]
+      },
+      {
+        "id": "reguler",
+        "name": "Reguler",
+        "courier": "J&T Express / SiCepat",
+        "eta": "2–4 hari kerja (gratis ongkir min. Rp250.000)",
+        "baseCost": 9000,
+        "onlyZones": ["jabodetabek", "jawa-besar", "jawa-lain", "luar-jawa"]
+      }
+    ],
+    "freeRegulerMinSubtotal": 250000
+  },
+  "vouchers": [
+    {
+      "code": "CASEHEMAT10",
+      "type": "percent",
+      "value": 10,
+      "maxDiscount": 30000,
+      "minSubtotal": 75000,
+      "description": "Diskon 10% (maks. Rp30.000) untuk min. belanja Rp75.000"
+    },
+    {
+      "code": "VOLT20K",
+      "type": "fixed",
+      "value": 20000,
+      "maxDiscount": 20000,
+      "minSubtotal": 150000,
+      "description": "Potongan langsung Rp20.000 untuk min. belanja Rp150.000"
+    },
+    {
+      "code": "BUNDLE50",
+      "type": "fixed",
+      "value": 50000,
+      "maxDiscount": 50000,
+      "minSubtotal": 300000,
+      "description": "Potongan spesial Rp50.000 untuk min. belanja Rp300.000"
+    }
+  ],
+  "paymentMethods": [
+    {
+      "id": "qris",
+      "group": "QRIS",
+      "name": "QRIS Instan (Semua Bank & E-Wallet)",
+      "fee": 0,
+      "eta": "Verifikasi otomatis < 10 detik",
+      "badge": "Paling Cepat"
+    },
+    {
+      "id": "va-bca",
+      "group": "VA",
+      "name": "Virtual Account BCA",
+      "fee": 1000,
+      "eta": "Verifikasi otomatis 1 menit",
+      "vaPrefix": "39010812"
+    },
+    {
+      "id": "va-mandiri",
+      "group": "VA",
+      "name": "Virtual Account Mandiri",
+      "fee": 1000,
+      "eta": "Verifikasi otomatis 1 menit",
+      "vaPrefix": "88908012"
+    },
+    {
+      "id": "va-bni",
+      "group": "VA",
+      "name": "Virtual Account BNI",
+      "fee": 1000,
+      "eta": "Verifikasi otomatis 1 menit",
+      "vaPrefix": "98812012"
+    },
+    {
+      "id": "ewallet-gopay",
+      "group": "E-Wallet",
+      "name": "GoPay / OVO / DANA / ShopeePay",
+      "fee": 0,
+      "eta": "Redirect instan & cashback simulasi"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "name": "Raka Pratama",
+      "device": "iPhone 16 Pro Max",
+      "product": "Armor Matte MagSafe Case",
+      "rating": 5,
+      "date": "2 hari lalu",
+      "comment": "Cutout kamera presisi banget, magnet nempel kuat ke powerbank. Order jam 14.00, sore sudah sampai pakai Instan."
+    },
+    {
+      "id": "rev-2",
+      "name": "Nadia Kusuma",
+      "device": "Samsung Galaxy A55",
+      "product": "Paket Full Protection",
+      "rating": 5,
+      "date": "5 hari lalu",
+      "comment": "Akhirnya tidak salah beli tipe HP karena label SKU langsung kelihatan di keranjang. Charger GaN 30W adem dipakai."
+    },
+    {
+      "id": "rev-3",
+      "name": "Dimas Saputra",
+      "device": "iPhone 14",
+      "product": "Paket Khusus iPhone 13 & 14",
+      "rating": 5,
+      "date": "1 minggu lalu",
+      "comment": "Sangat membantu bundlingnya langsung dapat kabel Lightning yang pas. Harga jauh lebih hemat daripada beli satuan."
+    },
+    {
+      "id": "rev-4",
+      "name": "Salsa Amelia",
+      "device": "Xiaomi 14",
+      "product": "VoltCore GaN 65W Dual USB-C",
+      "rating": 5,
+      "date": "1 minggu lalu",
+      "comment": "Satu kepala buat HP sama laptop kerja. Checkout QRIS super cepat, tidak perlu nunggu balasan chat admin."
+    }
+  ]
+}

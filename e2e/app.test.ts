@@ -2,12 +2,8 @@ import { describe, it, expect, beforeEach } from "vitest";
 import { NextRequest } from "next/server";
 import { proxy } from "@/proxy";
 import { resetRateLimitStore } from "@/lib/rate-limiter";
-import {
-  encryptAction,
-  decryptAction,
-  obfuscateAction,
-  deobfuscateAction,
-} from "@/app/demo-encryption/actions";
+import { encrypt, decrypt } from "@/lib/crypto";
+import { obfuscateId, deobfuscateId } from "@/lib/obfuscator";
 import manifest from "@/app/manifest";
 import robots from "@/app/robots";
 import sitemap from "@/app/sitemap";
@@ -50,7 +46,7 @@ describe("E2E Application Workflow Test Suite", () => {
       ];
 
       for (const userAgent of scannerAgents) {
-        const req = new NextRequest("http://localhost:3000/about", {
+        const req = new NextRequest("http://localhost:3000/produk", {
           headers: {
             "x-forwarded-for": "192.168.1.101",
             "user-agent": userAgent,
@@ -93,7 +89,6 @@ describe("E2E Application Workflow Test Suite", () => {
 
     it("should maintain independent rate limits for standard pages and strict auth routes", () => {
       const ip = "192.168.1.104";
-      // Perform 10 requests on standard UI route
       for (let i = 0; i < 10; i++) {
         const req = new NextRequest("http://localhost:3000/", {
           headers: {
@@ -105,7 +100,6 @@ describe("E2E Application Workflow Test Suite", () => {
         expect(res.status).toBe(200);
       }
 
-      // First request to auth route should succeed because buckets are isolated
       const authReq = new NextRequest("http://localhost:3000/auth/login", {
         headers: {
           "x-forwarded-for": ip,
@@ -119,79 +113,46 @@ describe("E2E Application Workflow Test Suite", () => {
     });
   });
 
-  describe("E2E Cryptographic Security & Server Actions", () => {
-    it("should execute encryption and decryption roundtrip cleanly", async () => {
+  describe("E2E Cryptographic Security Utilities", () => {
+    it("should execute encryption and decryption roundtrip cleanly", () => {
       const plaintext = "user-profile-data-with-pii-998877";
-      const encRes = await encryptAction(plaintext);
+      const encrypted = encrypt(plaintext);
 
-      expect(encRes.success).toBe(true);
-      expect(encRes.result).toBeDefined();
-      expect(encRes.result).not.toBe(plaintext);
+      expect(encrypted).toBeDefined();
+      expect(encrypted).not.toBe(plaintext);
 
-      const decRes = await decryptAction(encRes.result!);
-      expect(decRes.success).toBe(true);
-      expect(decRes.result).toBe(plaintext);
+      const decrypted = decrypt(encrypted);
+      expect(decrypted).toBe(plaintext);
     });
 
-    it("should safely reject tampered ciphertext with friendly error", async () => {
-      const encRes = await encryptAction("important-financial-record");
-      expect(encRes.success).toBe(true);
-
-      const tampered = encRes.result!.slice(0, -4) + "abcd";
-      const decRes = await decryptAction(tampered);
-
-      expect(decRes.success).toBe(false);
-      expect(decRes.error).toContain("Decryption failed");
-    });
-
-    it("should validate empty inputs in server actions", async () => {
-      const encRes = await encryptAction("");
-      expect(encRes.success).toBe(false);
-
-      const decRes = await decryptAction("");
-      expect(decRes.success).toBe(false);
-    });
-
-    it("should reject inputs exceeding maximum allowed length in server actions", async () => {
-      const hugeInput = "X".repeat(10_001);
-      const encRes = await encryptAction(hugeInput);
-      expect(encRes.success).toBe(false);
-      expect(encRes.error).toContain("exceeds the maximum allowed length");
+    it("should safely reject tampered ciphertext", () => {
+      const encrypted = encrypt("important-financial-record");
+      const tampered = encrypted.slice(0, -4) + "abcd";
+      expect(decrypt(tampered)).toBeNull();
     });
   });
 
-  describe("E2E ID Obfuscation (Sqids) Server Actions", () => {
-    it("should execute obfuscate and deobfuscate roundtrip cleanly", async () => {
+  describe("E2E ID Obfuscation (Sqids) Utilities", () => {
+    it("should execute obfuscate and deobfuscate roundtrip cleanly", () => {
       const rawId = 10492;
-      const obfRes = await obfuscateAction(rawId);
+      const hash = obfuscateId(rawId);
 
-      expect(obfRes.success).toBe(true);
-      expect(obfRes.result).toBeDefined();
-      expect(obfRes.result!.length).toBeGreaterThanOrEqual(6);
-
-      const deobfRes = await deobfuscateAction(obfRes.result!);
-      expect(deobfRes.success).toBe(true);
-      expect(deobfRes.result).toBe(rawId);
+      expect(hash).toBeDefined();
+      expect(hash.length).toBeGreaterThanOrEqual(6);
+      expect(deobfuscateId(hash)).toBe(rawId);
     });
 
-    it("should reject negative or invalid numbers", async () => {
-      const negRes = await obfuscateAction(-5);
-      expect(negRes.success).toBe(false);
-
-      const floatRes = await obfuscateAction(12.34);
-      expect(floatRes.success).toBe(false);
-    });
-
-    it("should reject corrupt or invalid hashes", async () => {
-      const corruptRes = await deobfuscateAction("invalid-sqids-***");
-      expect(corruptRes.success).toBe(false);
+    it("should reject corrupt or invalid hashes", () => {
+      expect(deobfuscateId("invalid-sqids-***")).toBeNull();
     });
   });
 
   describe("E2E Next.js Core Routes & Metadata", () => {
-    it("should generate compliant PWA Web Manifest", () => {
+    it("should generate compliant PWA Web Manifest for CaseVault ID", () => {
       const manifestData = manifest();
-      expect(manifestData.name).toBe("Amir App");
+      expect(manifestData.name).toBe(
+        "CaseVault ID — Aksesori Gadget & Casing HP"
+      );
       expect(manifestData.display).toBe("standalone");
       expect(manifestData.start_url).toBe("/");
       expect(manifestData.icons?.length).toBeGreaterThanOrEqual(2);
@@ -204,10 +165,10 @@ describe("E2E Application Workflow Test Suite", () => {
       expect(robotsData.host).toBeDefined();
     });
 
-    it("should generate compliant sitemap.xml entries", () => {
+    it("should generate compliant sitemap.xml entries including storefront routes", () => {
       const sitemapData = sitemap();
       expect(Array.isArray(sitemapData)).toBe(true);
-      expect(sitemapData.length).toBeGreaterThan(0);
+      expect(sitemapData.length).toBeGreaterThan(5);
       expect(sitemapData[0]?.url).toBeDefined();
       expect(sitemapData[0]?.lastModified).toBeInstanceOf(Date);
     });

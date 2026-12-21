@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f1f5f9"/>
+      <stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="case" x1="185" y1="90" x2="415" y2="510" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#090d16"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg)"/>
+  <ellipse cx="300" cy="526" rx="118" ry="18" fill="#0f172a" fill-opacity="0.16"/>
+  <rect x="184" y="82" width="232" height="436" rx="44" fill="url(#case)" stroke="#334155" stroke-width="4"/>
+  <rect x="198" y="96" width="204" height="408" rx="34" stroke="#475569" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="206" y="108" width="110" height="114" rx="26" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+  <circle cx="238" cy="140" r="19" fill="#020617" stroke="#64748b" stroke-width="3"/>
+  <circle cx="238" cy="140" r="9" fill="#1e3a8a"/>
+  <circle cx="238" cy="190" r="19" fill="#020617" stroke="#64748b" stroke-width="3"/>
+  <circle cx="238" cy="190" r="9" fill="#1e3a8a"/>
+  <circle cx="286" cy="165" r="19" fill="#020617" stroke="#64748b" stroke-width="3"/>
+  <circle cx="286" cy="165" r="9" fill="#1d4ed8"/>
+  <circle cx="286" cy="130" r="5" fill="#cbd5e1"/>
+  <circle cx="286" cy="200" r="4" fill="#334155"/>
+  <circle cx="300" cy="340" r="54" stroke="#cbd5e1" stroke-opacity="0.72" stroke-width="10"/>
+  <rect x="295" y="408" width="10" height="36" rx="5" fill="#cbd5e1" fill-opacity="0.72"/>
+  <rect x="240" y="476" width="120" height="8" rx="4" fill="#2563eb" fill-opacity="0.85"/>
+  <rect x="416" y="218" width="7" height="66" rx="3.5" fill="#334155"/>
+  <rect x="177" y="182" width="7" height="36" rx="3.5" fill="#334155"/>
+  <rect x="177" y="228" width="7" height="44" rx="3.5" fill="#334155"/>
+  <text x="300" y="566" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#334155" letter-spacing="1">ARMOR MATTE MAGSAFE</text>
+</svg>

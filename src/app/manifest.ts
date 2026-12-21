@@ -2,13 +2,14 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Amir App",
-    short_name: "AmirApp",
-    description: "Amir App Progressive Web App",
+    name: "CaseVault ID — Aksesori Gadget & Casing HP",
+    short_name: "CaseVault ID",
+    description:
+      "Toko online casing HP, charger GaN, kabel braided, dan aksesori gadget dengan checkout otomatis 24 jam.",
     start_url: "/",
     display: "standalone",
-    background_color: "#ffffff",
-    theme_color: "#000000",
+    background_color: "#f8fafc",
+    theme_color: "#2563eb",
     icons: [
       {
         src: "/icon-192x192.png",

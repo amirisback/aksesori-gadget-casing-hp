@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "CaseVault ID",
     "loading": "Memuat...",
     "error": "Terjadi kesalahan",
     "retry": "Coba Lagi",
@@ -10,15 +10,25 @@
     "cancel": "Batal",
     "delete": "Hapus",
     "edit": "Ubah",
-    "search": "Cari",
+    "search": "Cari casing, charger GaN, kabel...",
     "close": "Tutup",
     "yes": "Ya",
     "no": "Tidak",
     "or": "atau",
-    "and": "dan"
+    "and": "dan",
+    "viewAll": "Lihat Semua",
+    "addToCart": "Tambah ke Keranjang",
+    "buyNow": "Beli Sekarang",
+    "stockReady": "Stok Siap Kirim",
+    "stockLow": "Sisa Sedikit",
+    "outOfStock": "Habis"
   },
   "nav": {
     "home": "Beranda",
+    "catalog": "Katalog",
+    "flashSale": "Flash Sale",
+    "bundling": "Bundling",
+    "cart": "Keranjang",
     "about": "Tentang",
     "contact": "Kontak",
     "menu": "Menu",
@@ -31,47 +41,50 @@
     "system": "Sistem"
   },
   "home": {
-    "title": "Selamat Datang",
-    "subtitle": "Untuk memulai, edit file page.tsx.",
-    "description": "Mencari titik awal atau instruksi lebih lanjut? Kunjungi",
+    "title": "Casing & Charger GaN Presisi untuk HP Anda",
+    "subtitle": "Checkout otomatis 24 jam tanpa antre chat. Pilih tipe HP, kunci SKU akurat, kirim hari ini.",
+    "description": "Temukan casing MagSafe anti-drop, charger GaN fast charging, kabel braided 100W, tempered glass 9H, dan paket bundling hemat.",
     "templates": "Template",
     "learning": "Pusat Belajar",
     "deployNow": "Deploy Sekarang",
     "documentation": "Dokumentasi"
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Aplikasi Web Progressive"
+    "title": "CaseVault ID — Casing HP, Charger GaN & Aksesori Gadget",
+    "description": "Toko online aksesori gadget & casing HP D2C cepat. Filter tipe HP iPhone 13-16, Samsung S24/A55, Xiaomi, OPPO. Bundling hemat, Flash Sale otomatis & checkout QRIS/VA."
   },
   "error": {
     "notFound": "Halaman tidak ditemukan",
-    "notFoundDescription": "Maaf, halaman yang Anda cari tidak ada.",
+    "notFoundDescription": "Maaf, halaman atau produk yang Anda cari tidak tersedia.",
     "serverError": "Kesalahan Server",
     "serverErrorDescription": "Terjadi kesalahan pada server. Silakan coba lagi nanti.",
     "goHome": "Kembali ke Beranda"
   },
   "footer": {
-    "copyright": "© {year} Amir App. Semua hak dilindungi.",
-    "madeWith": "Dibuat dengan"
+    "copyright": "© {year} CaseVault ID. Semua hak dilindungi.",
+    "madeWith": "Dibuat dengan",
+    "tagline": "Storefront D2C aksesori gadget & casing HP presisi. Checkout otomatis 24 jam dengan garansi tukar baru.",
+    "serviceHours": "Senin - Minggu, 08.00 - 22.00 WIB",
+    "address": "Ruko Tech Hub Blok B12, Jakarta Barat"
   },
   "demo": {
     "title": "Enkripsi & Penyamaran ID",
     "subtitle": "Keamanan tingkat tinggi & URL yang bersih untuk Next.js",
-    "intro": "Halaman ini menunjukkan implementasi dari dua teknik pengamanan ID yang telah diintegrasikan ke dalam template ini.",
+    "intro": "Utilitas keamanan terintegrasi.",
     "obfuscationTitle": "1. Penyamaran ID (Sqids)",
-    "obfuscationDesc": "Mengubah ID integer berurutan (misal dari database) menjadi string acak pendek dan ramah URL. Cocok untuk menyembunyikan ID agar tidak ditebak.",
-    "obfuscationPlaceholder": "Masukkan ID angka positif (misal: 12345)",
+    "obfuscationDesc": "Mengubah ID integer menjadi string pendek.",
+    "obfuscationPlaceholder": "Masukkan ID angka positif",
     "obfuscateButton": "Samarkan ID",
     "deobfuscateButton": "Kembalikan ID",
     "encryptionTitle": "2. Enkripsi Kriptografis (AES-256-GCM)",
-    "encryptionDesc": "Enkripsi tingkat tinggi yang aman, terautentikasi (AES-GCM), dan anti-manipulasi. Hanya berjalan di sisi server (Server Component / Action).",
-    "encryptionPlaceholder": "Masukkan teks atau UUID sensitif",
+    "encryptionDesc": "Enkripsi sisi server AES-GCM.",
+    "encryptionPlaceholder": "Masukkan teks sensitif",
     "encryptButton": "Enkripsi Teks",
     "decryptButton": "Dekripsi Teks",
     "result": "Hasil",
     "original": "Asli",
     "processed": "Hasil Proses",
-    "errorInvalidNumber": "Silakan masukkan angka positif yang valid.",
+    "errorInvalidNumber": "Masukkan angka positif yang valid.",
     "errorEmptyText": "Teks tidak boleh kosong.",
     "success": "Sukses!"
   }

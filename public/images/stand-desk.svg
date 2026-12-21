@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="alu" x1="160" y1="120" x2="440" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e2e8f0"/>
+      <stop offset="0.5" stop-color="#94a3b8"/>
+      <stop offset="1" stop-color="#475569"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg)"/>
+  <ellipse cx="300" cy="494" rx="158" ry="22" fill="#0f172a" fill-opacity="0.16"/>
+  <path d="M180 468H420L396 426H204L180 468Z" fill="url(#alu)" stroke="#334155" stroke-width="3"/>
+  <path d="M276 426L334 210H372L314 426H276Z" fill="#64748b" stroke="#334155" stroke-width="3"/>
+  <rect x="210" y="132" width="180" height="236" rx="28" transform="rotate(-12 210 132)" fill="#0f172a" stroke="#94a3b8" stroke-width="4"/>
+  <circle cx="312" cy="242" r="42" stroke="#2563eb" stroke-width="9"/>
+  <path d="M214 396H276L282 372H226L214 396Z" fill="#334155"/>
+  <text x="300" y="556" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e293b" letter-spacing="1">ALUMINUM DESK STAND</text>
+</svg>

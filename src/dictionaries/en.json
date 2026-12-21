@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "CaseVault ID",
     "loading": "Loading...",
     "error": "An error occurred",
     "retry": "Retry",
@@ -10,15 +10,25 @@
     "cancel": "Cancel",
     "delete": "Delete",
     "edit": "Edit",
-    "search": "Search",
+    "search": "Search cases, GaN chargers, cables...",
     "close": "Close",
     "yes": "Yes",
     "no": "No",
     "or": "or",
-    "and": "and"
+    "and": "and",
+    "viewAll": "View All",
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "stockReady": "Ready to Ship",
+    "stockLow": "Low Stock",
+    "outOfStock": "Sold Out"
   },
   "nav": {
     "home": "Home",
+    "catalog": "Catalog",
+    "flashSale": "Flash Sale",
+    "bundling": "Bundles",
+    "cart": "Cart",
     "about": "About",
     "contact": "Contact",
     "menu": "Menu",
@@ -31,41 +41,44 @@
     "system": "System"
   },
   "home": {
-    "title": "Welcome",
-    "subtitle": "To get started, edit the page.tsx file.",
-    "description": "Looking for a starting point or more instructions? Head over to",
+    "title": "Precision Cases & GaN Chargers for Your Phone",
+    "subtitle": "24/7 automated checkout without chat queues. Select your model, lock exact SKU, ship today.",
+    "description": "Shop drop-proof MagSafe cases, GaN fast chargers, 100W braided cables, 9H tempered glass, and money-saving bundles.",
     "templates": "Templates",
     "learning": "Learning Center",
     "deployNow": "Deploy Now",
     "documentation": "Documentation"
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Progressive Web Application"
+    "title": "CaseVault ID — Phone Cases, GaN Chargers & Tech Accessories",
+    "description": "Fast D2C gadget accessory storefront. Filter by iPhone 13-16, Samsung S24/A55, Xiaomi, OPPO. Smart bundles, live Flash Sale & instant QRIS/VA checkout."
   },
   "error": {
     "notFound": "Page not found",
-    "notFoundDescription": "Sorry, the page you are looking for does not exist.",
+    "notFoundDescription": "Sorry, the page or product you are looking for is not available.",
     "serverError": "Server Error",
     "serverErrorDescription": "A server error occurred. Please try again later.",
     "goHome": "Go to Homepage"
   },
   "footer": {
-    "copyright": "© {year} Amir App. All rights reserved.",
-    "madeWith": "Made with"
+    "copyright": "© {year} CaseVault ID. All rights reserved.",
+    "madeWith": "Made with",
+    "tagline": "Precision gadget accessories & phone case D2C storefront. 24/7 automated checkout with replacement warranty.",
+    "serviceHours": "Mon - Sun, 08:00 - 22:00 WIB",
+    "address": "Tech Hub Block B12, West Jakarta"
   },
   "demo": {
     "title": "ID Encryption & Obfuscation",
     "subtitle": "High security & clean URLs for Next.js",
-    "intro": "This page demonstrates the implementation of two ID security techniques that have been integrated into this template.",
+    "intro": "Integrated security utilities.",
     "obfuscationTitle": "1. ID Obfuscation (Sqids)",
-    "obfuscationDesc": "Converts sequential database integer IDs into short, unique, and URL-friendly strings. Perfect for hiding IDs from being guessed.",
-    "obfuscationPlaceholder": "Enter positive number ID (e.g. 12345)",
+    "obfuscationDesc": "Converts sequential integer IDs into short URL-friendly strings.",
+    "obfuscationPlaceholder": "Enter positive number ID",
     "obfuscateButton": "Obfuscate ID",
     "deobfuscateButton": "Deobfuscate ID",
     "encryptionTitle": "2. Cryptographic Encryption (AES-256-GCM)",
-    "encryptionDesc": "High-security, authenticated, and tamper-proof AES-GCM encryption. Runs exclusively on the server (Server Component / Action).",
-    "encryptionPlaceholder": "Enter sensitive text or UUID",
+    "encryptionDesc": "Server-side authenticated AES-GCM encryption.",
+    "encryptionPlaceholder": "Enter sensitive text",
     "encryptButton": "Encrypt Text",
     "decryptButton": "Decrypt Text",
     "result": "Result",
